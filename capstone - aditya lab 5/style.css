@@ -1,0 +1,306 @@
+/* CSS Variables for consistency */
+:root {
+    --primary-color: #e96309;
+    --secondary-color: #0072e4;
+    --accent-color: #28a745;
+    --text-color: #060606;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+    --spacing: 1rem;
+    --border-radius: 8px;
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing);
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 6px;
+    background: var(--primary-color);
+    color: rgb(224, 222, 222);
+    padding: 8px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 6px;
+}
+
+/* Header */
+header {
+    background: rgb(235, 4, 4);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Hero */
+.hero {
+    background: url('images/hero-banner.jpg') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 5rem var(--spacing);
+    animation: fadeIn 2s ease-in;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background: var(--accent-color);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    transition: background 0.25s ease;
+}
+
+.cta-button:hover {
+    background: #218838;
+}
+
+/* Tours */
+.tours {
+    padding: 4rem 0;
+    background: white;
+}
+
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.tour-card {
+    background: var(--secondary-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease;
+}
+
+.tour-card:hover {
+    transform: translateY(-5px);
+}
+
+.tour-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tour-card h3 {
+    margin: var(--spacing);
+}
+
+.tour-card p {
+    margin: 0 var(--spacing);
+}
+
+.price {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.card-button {
+    display: block;
+    margin: var(--spacing);
+    text-align: center;
+    background: var(--primary-color);
+    color: white;
+    padding: 0.5rem;
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    transition: background 0.25s ease;
+}
+
+.card-button:hover {
+    background: #0056b3;
+}
+
+/* Reviews */
+.reviews {
+    padding: 4rem 0;
+    background: var(--secondary-color);
+}
+
+.review-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.review {
+    background: white;
+    padding: var(--spacing);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+/* Itinerary */
+.itinerary {
+    padding: 4rem 0;
+    background: white;
+}
+
+.itinerary ul {
+    list-style: disc;
+    margin-left: 2rem;
+}
+
+/* Contact */
+.contact {
+    padding: 4rem 0;
+    background: var(--secondary-color);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+label {
+    font-weight: 500;
+}
+
+input, select, textarea {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+}
+
+/* Footer */
+footer {
+    background: var(--text-color);
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.social-icons a {
+    color: white;
+    transition: color 0.25s ease;
+}
+
+.social-icons a:hover {
+    color: var(--primary-color);
+}
+
+/* Keyframe Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .tour-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+    
+    .hero {
+        padding: 3rem var(--spacing);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .tour-card {
+        margin: 0 auto;
+        max-width: 100%;
+    }
+    
+    .review-list {
+        gap: 1rem;
+    }
+}

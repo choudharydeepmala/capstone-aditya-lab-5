@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploreWorld Travel Agency</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="./image/unnamed.jpg" alt="ExploreWorld Logo" width="50" height="50">
+                <h1>Aditours</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#tours">Tours</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <h2>Discover Your Next Adventure</h2>
+            <p>Explore breathtaking destinations with our curated tour packages.</p>
+            <a href="#tours" class="cta-button">View Tours</a>
+        </div>
+    </section>
+
+    <main id="main-content">
+        <section id="tours" class="tours">
+            <div class="container">
+                <h2>Featured Tour Packages</h2>
+                <div class="tour-grid">
+                    <article class="tour-card">
+                        <img src="./image/licensed-image.jpg" alt="Bali Beach Tour" width="300" height="200">
+                        <h3>Bali Beach Escape</h3>
+                        <p>Relax on pristine beaches and explore ancient temples.</p>
+                        <p class="price"> ₹30,200</p>
+                        <a href="#" class="card-button">Book Now</a>
+                    </article>
+                    <article class="tour-card">
+                        <img src="./image/licensed-image (1).jpg" alt="Swiss Alps Adventure" width="300" height="200">
+                        <h3>Swiss Alps Adventure</h3>
+                        <p>Hike through stunning mountains and enjoy alpine villages.</p>
+                        <p class="price"> ₹10,800</p>
+                        <a href="#" class="card-button">Book Now</a>
+                    </article>
+                    <article class="tour-card">
+                        <img src="./image/licensed-image (2).jpg" alt="Japan Cultural Tour" width="300" height="200">
+                        <h3>Japan Cultural Tour</h3>
+                        <p>Immerse in tradition with visits to Kyoto and Tokyo.</p>
+                        <p class="price"> ₹80,000</p>
+                        <a href="#" class="card-button">Book Now</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2>What Our Travelers Say</h2>
+                <div class="review-list">
+                    <article class="review">
+                        <p>"An unforgettable experience! The Bali tour was perfectly organized."</p>
+                        <cite>- Adi.</cite>
+                    </article>
+                    <article class="review">
+                        <p>"The Swiss Alps hike was breathtaking. Highly recommend!"</p>
+                        <cite>- Tushar.</cite>
+                    </article>
+                    <article class="review">
+                        <p>"Japan's culture came alive through this tour. Exceptional service."</p>
+                        <cite>- isha gupta.</cite>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="itinerary" class="itinerary">
+            <div class="container">
+                <h2>Sample Itinerary: Bali Beach Escape</h2>
+                <ul>
+                    <li><strong>Day 1:</strong> Arrival and beach relaxation in Ubud.</li>
+                    <li><strong>Day 2:</strong> Temple visit and cultural immersion.</li>
+                    <li><strong>Day 3:</strong> Snorkeling and sunset cruise.</li>
+                    <li><strong>Day 4:</strong> Departure with memories.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Inquire About a Tour</h2>
+                <form action="#" method="post">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Your full name">
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    
+                    <label for="destination">Preferred Destination:</label>
+                    <select id="destination" name="destination">
+                        <option value="bali">Bali</option>
+                        <option value="swiss-alps">Swiss Alps</option>
+                        <option value="japan">Japan</option>
+                    </select>
+                    
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" placeholder="Tell us more about your interests"></textarea>
+                    
+                    <button type="submit" class="cta-button">Send Inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Contact: info@exploreworld.com | +1-234-567-890</p>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                <a href="#" aria-label="Twitter"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg></a>
+            </div>
+            <p>&copy; 2025 Adi world tour. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
